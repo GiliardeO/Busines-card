@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busines card</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome para ícones (gratuito) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="card" id="profileCard">
+            <!-- Botão de tema -->
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+
+            <!-- Foto de perfil -->
+            <div class="profile-image">
+                <img src="assets/minha-foto.jpeg" alt="Foto de perfil" id="avatar">
+            </div>
+
+            <!-- Informações do perfil -->
+            <div class="profile-info">
+                <h1 id="userName">Giliarde de Oliveira</h1>
+                <p class="profession">Engenheiro de Software | Desenvolvedor Front-end</p>
+                <p class="bio" id="userBio">
+                    Código limpo, design intuitivo, experiências memoráveis.
+                </p>
+
+                <!-- Contador de seguidores -->
+                <div class="followers">
+                    <span id="followerCount">0</span>
+                    <span>seguidores</span>
+                    <button class="follow-btn" id="followBtn">Seguir</button>
+                </div>
+
+                <!-- Botões de ação -->
+                <div class="actions">
+                    <button class="btn-primary" id="moreInfoBtn">Ver mais</button>
+                </div>
+
+                <!-- Redes sociais -->
+                <div class="social-links">
+                    <a href="#" class="social-icon" id="githubLink">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#" class="social-icon" id="linkedinLink">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Informações extras (inicialmente ocultas) -->
+            <div class="extra-info" id="extraInfo">
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>giliardedeoliveiraluna@gmail.com</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Vila Velha, ES</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-calendar"></i>
+                    <span>Ingressou em 2026</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
